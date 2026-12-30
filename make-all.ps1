@@ -16,6 +16,9 @@ go 'Whistler'
 go 'Grimentz'
 go 'Paradiski'
 
+# This area's source records are maintained in the checked-in CSV.
+./make-vpm 'Les 3 Vallées' -fromcsv
+
 go 'Portes du Soleil' -resorts @(
   echo 'Avoriaz' 'Morzine' 'Les Crosets' 'Champoussin' 'Champery'
 )
