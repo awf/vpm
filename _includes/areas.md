@@ -8,6 +8,7 @@ Ski areas for which we have computed [Vert per minute](/)
   - [Espace Killy](data/Espace_Killy)
     - Just [Tignes](data/Tignes)
   - [Portes du Soleil](data/Portes_du_Soleil)
+  - [Les 3 Vallées](data/Les_3_Vallées)
   - [Paradiski](data/Paradiski)
 * Italy
   - [Val Gardena](data/Val_Gardena)
