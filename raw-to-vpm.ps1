@@ -100,6 +100,10 @@ function tr($tag='td',$dict) {
 $lifts = $lifts | Sort-Object -desc vpm
 
 # create dokuwiki table
+$sourceMetadata = if ($raw[0].source -and $raw[0].source_url) {
+  "source: $($raw[0].source)`nsource_url: $($raw[0].source_url)`n"
+}
+
 $table = $lifts | ForEach-Object {
 @"
 ---
@@ -107,7 +111,7 @@ layout: area
 area: $area
 collected: $(get-date -format y)
 title: VPM for $area
----
+${sourceMetadata}---
 "@
 
   "<table>"
